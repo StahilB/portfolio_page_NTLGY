@@ -50,12 +50,6 @@ I am interested in:
 - working with AI agents and LLM tools
 - studying scalable backend architecture
 
-## Contacts
-
-- GitHub: your-github-link
-- Telegram: your-telegram-link
-- Email: your-email
-
 ---
 
 > Learning fast. Building real systems. Thinking long-term.
